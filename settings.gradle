@@ -1,5 +1,5 @@
 pluginManagement {
-    gradle.ext.agpVersion = '7.1.1'
+    gradle.ext.agpVersion = '7.4.2'
     gradle.ext.automatticPublishToS3Version = '0.9.0'
 
     plugins {
